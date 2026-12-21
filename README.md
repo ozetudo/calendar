@@ -1,11 +1,11 @@
 # カレンダー
 
 <!-- zunocal:calendar:current:start -->
-![今月のカレンダー](assets/calendar-current-73338c66ba41.svg)
+![今月のカレンダー](assets/calendar-current-9c3c45ebfa94.svg)
 <!-- zunocal:calendar:current:end -->
 
 <!-- zunocal:calendar:next:start -->
-![来月のカレンダー](assets/calendar-next-73338c66ba41.svg)
+![来月のカレンダー](assets/calendar-next-9c3c45ebfa94.svg)
 <!-- zunocal:calendar:next:end -->
 
 ## 購読
